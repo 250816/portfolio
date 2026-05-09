@@ -1,22 +1,100 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <title>Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            padding: 50px;
+        }
+
+        h1 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: #1e293b;
+            margin: 20px auto;
+            padding: 20px;
+            width: 60%;
+            border-radius: 10px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #38bdf8;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #0ea5e9;
+        }
+    </style>
 </head>
+
 <body>
 
+<div class="container">
+
     <h1>Youssef Ehab</h1>
+    <p>Computer Science Student | C++ | Problem Solving</p>
 
-    <p>
-        Computer Science student interested in C++ and problem solving.
-    </p>
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            CS student at MSA University interested in programming and building simple software projects.
+        </p>
+    </div>
 
-    <h2>Projects</h2>
-    <ul>
-        <li>XO Game (C++)</li>
-        <li>Student Grades (C++)</li>
-        <li>Hero&Enemies Game (C++)</li>
-    </ul>
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>C++ Programming</li>
+            <li>Problem Solving</li>
+            <li>Basic Programming Logic</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li>✔ XO Game (C++)</li>
+            <li>✔ Hero&Enemies Game (C++)</li>
+            <li>✔ Student Grade System (C++)</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: yoka.sakr@gmail.com</p>
+
+        <a class="btn" href="https://github.com/">GitHub</a>
+    </div>
+
+</div>
 
 </body>
 </html>
